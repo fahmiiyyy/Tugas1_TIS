@@ -1,0 +1,201 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FFFFFF">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center">
+
+        <LinearLayout
+            android:id="@+id/main"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginHorizontal="24dp"
+            android:maxWidth="600dp"
+            android:orientation="vertical"
+            android:paddingTop="32dp"
+            android:paddingBottom="32dp">
+
+            <!-- FOTO -->
+            <ImageView
+                android:id="@+id/imgProfile"
+                android:layout_width="110dp"
+                android:layout_height="110dp"
+                android:layout_gravity="center"
+                android:scaleType="centerCrop"
+                android:src="@drawable/foto_fahmi"
+                android:layout_marginBottom="16dp"/>
+
+            <!-- NAMA -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="FAHMI MUHAMMAD FAYID DHINANTA"
+                android:textSize="18sp"
+                android:textStyle="bold"
+                android:layout_gravity="center"/>
+
+            <!-- KONTAK -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Malang, Indonesia | 62895605878274 | "
+                android:textSize="9sp"
+                android:textColor="#666666"
+                android:layout_gravity="center"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="fahmimuhammad2626@gmail.com"
+                android:textSize="9sp"
+                android:textColor="#666666"
+                android:layout_gravity="center"
+                android:layout_marginBottom="24dp"/>
+
+            <!-- SUMMARY -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="SUMMARY"
+                android:textSize="10sp"
+                android:textStyle="bold"
+                android:textColor="#00366d"/>
+
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="2dp"
+                android:background="#00366d"
+                android:layout_marginBottom="8dp"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Information Technology undergraduate specializing in Data Science with hands-on experience in data analysis, MySQL querying, and Python-based data processing through academic projects. Strong foundation in statistics and analytical reasoning, with a focus on extracting insights."
+                android:textSize="9sp"
+                android:lineSpacingExtra="4dp"
+                android:justificationMode="inter_word"
+                android:layout_marginBottom="20dp"/>
+
+            <!-- EDUCATION -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="EDUCATION"
+                android:textSize="10sp"
+                android:textStyle="bold"
+                android:textColor="#00366d"/>
+
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="2dp"
+                android:background="#00366d"
+                android:layout_marginBottom="8dp"/>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal">
+
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="University of Brawijaya | GPA 3,89 of 4,00"
+                    android:textSize="9sp"
+                    android:textStyle="bold"/>
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="July 2024 - Jan 2028 (expected)"
+                    android:textSize="9sp"
+                    android:textStyle="bold"/>
+
+            </LinearLayout>
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Bachelor of Information Technology (Data Science Track) \nRelevant Coursework: Statistics &amp;amp; Probability, Data Science, SQL Programming, Linear Algebra, Discrete Mathematics, Calculus."
+                android:textSize="9sp"
+                android:lineSpacingExtra="4dp"
+                android:justificationMode="inter_word"
+                android:layout_marginBottom="20dp"/>
+
+            <!-- ORGANIZATION -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="ORGANIZATIONAL EXPEREINCE"
+                android:textSize="10sp"
+                android:textStyle="bold"
+                android:textColor="#00366d"/>
+
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="2dp"
+                android:background="#00366d"
+                android:layout_marginBottom="8dp"/>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal">
+
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="Quadcopter Team | ROBOTIIK FILKOM Universitas Brawijaya"
+                    android:textSize="9sp"
+                    android:textStyle="bold"/>
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Oct 2024 - Present"
+                    android:textSize="9sp"
+                    android:textStyle="bold"/>
+
+            </LinearLayout>
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Motion Programmer \nSelected as programming support team member for KRTI 2025 (VTOL category); Team achieved Top 8 National ranking. \nAnalyzed flight test and mission execution data by documenting timing delays, orientation tolerances, and system response behavior using Python and spreadsheets, identifying operational patterns to improve mission stability during competition trials.\nDocumented troubleshooting processes and experimental findings in structured logs and shared spreadsheets, supporting clearer communication and faster decision making within programming and system teams. "
+                android:textSize="9sp"
+                android:lineSpacingExtra="4dp"
+                android:justificationMode="inter_word"
+                android:layout_marginBottom="20dp"/>
+
+            <!-- SKILLS -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="SKILLS"
+                android:textSize="10sp"
+                android:textStyle="bold"
+                android:textColor="#00366d"/>
+
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="2dp"
+                android:background="#00366d"
+                android:layout_marginBottom="8dp"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Data Analysis &amp; Querying: SQL (MySQL), Google Sheets (VLOOKUP/XLOOKUP, Pivot Tables, Charting)\nProgramming &amp; Libraries: Python (Pandas, NumPy, Matplotlib)\nData Visualization:  Looker Studio\nAnalytical Foundations: Statistical Analysis, Correlation Analysis, Data Interpretation\nVersion Control &amp; Environment: Git, Google Colab\nLanguages: Indonesian (Native), English (Professional Working Proficiency)"
+                android:textSize="9sp"
+                android:lineSpacingExtra="4dp"
+                android:justificationMode="inter_word"
+                android:layout_marginBottom="20dp"/>
+
+        </LinearLayout>
+
+    </LinearLayout>
+
+</ScrollView>
